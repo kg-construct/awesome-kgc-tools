@@ -32,6 +32,7 @@ Links and description of Knowledge Graphs Construction Tools
 
 ## NLP for KGC
 * [TNNT](https://w3id.org/kgcp/MEL-TNNT/) - (*The NLP/NER Toolkit*) - A tool that automates the extraction of categorised named entities from the unstructured information encoded in the source documents, using diverse NLP tools and NER models.
+* [gliner-neuro-symbolic-extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor) - Apache-2.0 single-pass INT8 ONNX entity and relation extractor mapping unstructured text to W3C Schema.org JSON-LD graphs with exact character offsets in Python and Java 17+.
 
 ## Mapping Specifications
 
